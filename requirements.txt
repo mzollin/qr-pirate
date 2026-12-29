@@ -9,7 +9,7 @@ pycoin==0.92718.20260405
 requests==2.34.2
 six==1.17.0
 soupsieve==4.1.6
-urllib3==2.8.0
+urllib3==2.8.1
 soupsieve==4.1.6
 urllib3==2.8.1
 zbarlight==4.0
