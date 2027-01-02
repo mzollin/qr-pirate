@@ -4,7 +4,7 @@ chardet==7.8.0
 icrawler==0.6.10
 idna==3.22
 lxml==6.2.1
-Pillow==13.0.0
+Pillow==13.1.0
 pycoin==0.92718.20260405
 requests==2.34.2
 six==1.17.0
